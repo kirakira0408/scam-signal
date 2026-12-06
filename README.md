@@ -3,7 +3,8 @@
 贴上可疑的 WhatsApp / SMS，马上知道哪里有问题、为什么、下一步怎么做。
 支持 **中文 / English / Bahasa Melayu**。纯前端，**信息不离开手机**。
 
-**Live demo：** _（部署后填上公开链接）_ — 打开就能用，不用 login。
+**Live demo：** https://kirakira0408.github.io/scam-signal/ — 打开就能用，不用 login。
+**Source：** https://github.com/kirakira0408/scam-signal
 
 ## Hackathon 声明（Signal in the Noise）
 
